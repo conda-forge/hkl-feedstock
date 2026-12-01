@@ -53,10 +53,10 @@ test:
   requires:
     - conda-verify
     - pip
-    - python <3.12
+    - python
   downstreams:
     # - hklpy  # FIXME: fails due to missing tiled package
-    - hklpy2  # does not fail
+    - hklpy2  # does not fail  # FIX: ImportError: cannot import name 'SignalRO' from 'ophyd' 
 
 about:
   home: http://repo.or.cz/w/hkl.git
