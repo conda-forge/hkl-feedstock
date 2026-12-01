@@ -1,11 +1,11 @@
 {% set name = "hkl" %}
 # https://repo.or.cz/hkl.git
 # git rev-list --count REFERENCE
-{% set version = "5.1.9.3843" %}
+{% set version = "5.2.2" %}
 # Git commit hash below.  Pinning the SHA (not the tag) is the
 # conda-forge convention and avoids problems with shallow clones not
 # fetching tags from branches other than the remote default.
-{% set git_rev = "63a67f242d577fdc49b5c77aa1df7a39d0f1c467" %}
+{% set git_rev = "1502b8e8b22649584ecb8bf6311a755531b1ec19" %}
 
 package:
   name: {{ name|lower }}
@@ -20,7 +20,7 @@ source:
   git_rev: {{ git_rev }}
 
 build:
-  number: 1
+  number: 0
   skip: True  # [py<39 or win or osx]
 
 requirements:
@@ -30,7 +30,7 @@ requirements:
     - autoconf
     - git
     - make
-    - pkg-config
+    - pkgconf
   host:
     - autoconf-archive
     - automake
@@ -53,10 +53,10 @@ test:
   requires:
     - conda-verify
     - pip
-    - python <3.12
+    - python
   downstreams:
     # - hklpy  # FIXME: fails due to missing tiled package
-    - hklpy2  # does not fail
+    - hklpy2 >=1.0.1
 
 about:
   home: http://repo.or.cz/w/hkl.git
