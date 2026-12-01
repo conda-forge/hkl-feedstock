@@ -56,7 +56,7 @@ test:
     - python
   downstreams:
     # - hklpy  # FIXME: fails due to missing tiled package
-    - hklpy2  # does not fail  # FIX: ImportError: cannot import name 'SignalRO' from 'ophyd' 
+    - hklpy2 >=1.0.1
 
 about:
   home: http://repo.or.cz/w/hkl.git
