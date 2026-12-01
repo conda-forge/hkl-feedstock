@@ -18,7 +18,6 @@ source:
   # unaffected by Anubis and reproducibly delivers the source tree.
   git_url: https://repo.or.cz/hkl.git
   git_rev: {{ git_rev }}
-  git_depth: 1
 
 build:
   number: 0
@@ -31,7 +30,7 @@ requirements:
     - autoconf
     - git
     - make
-    - pkgconfig
+    - pkgconf
   host:
     - autoconf-archive
     - automake
