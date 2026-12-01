@@ -30,7 +30,7 @@ requirements:
     - autoconf
     - git
     - make
-    - pkg-config
+    - pkgconfig
   host:
     - autoconf-archive
     - automake
